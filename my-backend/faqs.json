@@ -1,0 +1,29 @@
+{
+  "faqs": [
+    {
+      "question": "What services do you offer?",
+      "answer": "We offer personalized travel planning, booking assistance, and destination recommendations."
+    },
+    {
+      "question": "How can I contact support?",
+      "answer": "You can reach support via our contact form or email."
+    },
+    {
+      "question": "What is the refund policy?",
+      "answer": "Refunds depend on the booking type. Contact support for detailed information."
+    },
+    {
+      "question": "Do you offer travel insurance?",
+      "answer": "Yes, we provide optional travel insurance."
+    },
+    {
+      "question": "Can I change my booking?",
+      "answer": "Booking changes depend on airline/hotel rules. We will assist you with adjustments."
+    }
+  ],
+  "keywords": {
+    "hello": "Hi there! How can I help you today?",
+    "help": "Sure! You can ask me about travel destinations, bookings, or FAQs.",
+    "pricing": "Our pricing depends on the destination. Please specify where you want to travel."
+  }
+}

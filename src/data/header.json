@@ -1,0 +1,22 @@
+{
+  "logo": {
+    "text": "MyTravelBlog",
+    "url": "/home"
+  },
+  "links": [
+    { "label": "Home", "id": "home", "path": "/home", "type": "scroll" },
+    { "label": "About", "id": "about", "path": "/about", "type": "redirect" },
+    { "label": "Contact", "id": "contact", "path": "/home", "type": "scroll" }
+  ],
+  "loginButton": {
+    "label": "Login",
+    "path": "/login"
+  },
+  "mobileMenu": {
+    "bgColor": "bg-blue-900",
+    "hoverColor": "hover:bg-blue-800"
+  },
+  "desktopMenu": {
+    "textHoverColor": "hover:text-gray-200"
+  }
+}

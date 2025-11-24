@@ -1,0 +1,24 @@
+{
+  "companyLinks": [
+    { "name": "Blog", "url": "#" },
+    { "name": "Privacy Policy", "url": "#" },
+    { "name": "FAQ's", "url": "#" },
+    { "name": "Contact", "url": "#" }
+  ],
+  "contact": {
+    "address": "Islamabad, Pakistan",
+    "phone": "+88(440)-550-8989"
+  },
+  "quickLinks": [
+    { "name": "Style Guide", "url": "#" },
+    { "name": "Career", "url": "#" },
+    { "name": "Help Text", "url": "#" }
+  ],
+  "socialLinks": [
+    { "name": "Facebook", "url": "#", "icon": "FaFacebookF" },
+    { "name": "Twitter", "url": "#", "icon": "FaTwitter" },
+    { "name": "Instagram", "url": "#", "icon": "FaInstagram" },
+    { "name": "YouTube", "url": "#", "icon": "FaYoutube" }
+  ],
+  "copyright": "© Copyright 2023. Powered by WPDeveloper"
+}
